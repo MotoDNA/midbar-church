@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:33:24+09:00",
+ "updated": "2026-12-05T18:03:28+09:00",
  "categories": [
   {
    "key": "sunday",
@@ -116,6 +116,13 @@
    "key": "friday",
    "name": "금요기도회",
    "videos": [
+    {
+     "id": "ETM2q8_aCgQ",
+     "title": "하나님의 충만함으로",
+     "scripture": "에베소서 3:14~19",
+     "date": "2026-12-04",
+     "note": ""
+    },
     {
      "id": "CLdDmSxEWaI",
      "title": "크고 은밀한 응답",
