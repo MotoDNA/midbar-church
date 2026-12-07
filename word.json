@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-05T18:03:28+09:00",
+ "updated": "2026-12-07T17:09:55+09:00",
  "categories": [
   {
    "key": "sunday",
    "name": "주일설교",
    "videos": [
+    {
+     "id": "YxTXhzNrugk",
+     "title": "시험을 이기고 싶을 때",
+     "scripture": "야고보서 1:1~7",
+     "date": "2026-12-06",
+     "note": ""
+    },
     {
      "id": "SmiRbcbAWyI",
      "title": "도움받고 싶을 때",
