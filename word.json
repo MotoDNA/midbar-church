@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:09:55+09:00",
+ "updated": "2026-12-12T20:06:05+09:00",
  "categories": [
   {
    "key": "sunday",
@@ -123,6 +123,13 @@
    "key": "friday",
    "name": "금요기도회",
    "videos": [
+    {
+     "id": "QD0aX1AEaVg",
+     "title": "바디매오의 믿음",
+     "scripture": "마가복음 10:46~52",
+     "date": "2026-12-11",
+     "note": ""
+    },
     {
      "id": "ETM2q8_aCgQ",
      "title": "하나님의 충만함으로",
