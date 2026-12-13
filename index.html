@@ -1262,7 +1262,7 @@ footer .wrap{padding-block:56px 48px}
       <div class="f-links"><a href="#about">교회소개</a><a href="#worship">예배안내</a><a href="#word">말씀</a><a href="#bulletin">주보</a><a href="#together">함께하기</a><a href="https://cafe.naver.com/midbarchurch" target="_blank" rel="noopener">네이버 카페 ↗</a><a href="https://www.youtube.com/@midbar-church-smilepastor" target="_blank" rel="noopener">유튜브 ↗</a></div>
     </div>
     <div class="f-bot">
-      <address id="footAddr"><span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>경기도 고양시 숲속마을1로 26 다인타운 4층 (일산은광교회 예배당)</span></address>
+      <address id="footAddr"><span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>경기도 고양시 숲속마을1로 26 다인타운 4층 (일산은광교회 예배당)</span><span><a href="tel:01057254319" style="color:inherit;text-decoration:none">010-5725-4319</a></span></address>
       <span>© 2026 광야교회</span>
     </div>
   </div>
@@ -1479,7 +1479,7 @@ footer .wrap{padding-block:56px 48px}
     if(gp){var want=G.photo&&/^[\w-]{10,}$/.test(G.photo)?"https://drive.google.com/thumbnail?id="+encodeURIComponent(G.photo)+"&sz=w800":(G.photoSrc||"pastor.jpg");if(gp.getAttribute("src")!==want)gp.setAttribute("src",want)}
     ALBUMS=(C.albums||[]).slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date))});renderAlbums();renderFaq(C);
     if(G.body)setHTML("greetBody",String(G.body).split(/\n\s*\n/).map(function(p){return '<p>'+BR(p.trim())+'</p>'}).join(""));
-    if(P.address)setHTML("footAddr",'<span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>'+E(P.address)+'</span>');
+    if(P.address)setHTML("footAddr",'<span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>'+E(P.address)+'</span><span><a href="tel:01057254319" style="color:inherit;text-decoration:none">010-5725-4319</a></span>');
   }
 
 
