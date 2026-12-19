@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:53:41+09:00",
+ "updated": "2026-12-19T16:54:15+09:00",
  "categories": [
   {
    "key": "sunday",
@@ -130,6 +130,13 @@
    "key": "friday",
    "name": "금요기도회",
    "videos": [
+    {
+     "id": "-wSduikTYLs",
+     "title": "예수님도 피하고 싶었던 기도",
+     "scripture": "누가복음 22:39~46",
+     "date": "2026-12-18",
+     "note": ""
+    },
     {
      "id": "QD0aX1AEaVg",
      "title": "바디매오의 믿음",
