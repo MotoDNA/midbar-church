@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-19T16:54:15+09:00",
+ "updated": "2026-12-21T17:53:34+09:00",
  "categories": [
   {
    "key": "sunday",
    "name": "주일설교",
    "videos": [
+    {
+     "id": "N_jxwi9SXf4",
+     "title": "순종해야 할 때",
+     "scripture": "누가복음 1:26~38",
+     "date": "2026-12-20",
+     "note": ""
+    },
     {
      "id": "D_iZERAj9Sw",
      "title": "자존감이 떨어질 때",
