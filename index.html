@@ -989,9 +989,9 @@ footer .wrap{padding-block:56px 48px}
   <div class="pray">
     <div class="wrap">
       <p class="label">기도 부탁</p>
-      <h2><span class="nw">광야교회의 성전 마련을 위해</span><br><em class="nw">함께 기도해주세요.</em></h2>
+      <h2><span class="nw">광야교회의 부흥을 위해</span><br><em class="nw">함께 기도해 주세요</em></h2>
       <div class="pray-row">
-        <p>재정적으로 자립하여 현장 예배 장소를 속히 마련할 수 있도록, 그리고 예배당을 무료로 내어 주신 일산은광교회 당회와 성도님들을 위해서도 함께 기도해 주세요.</p>
+        <p>광야교회가 새성전을 마련하도록 허락해 주신 하나님께 감사를 드리며 새성전에 사랑받는 하나님의 자녀들이 풍성히 채워져 재정적으로 자립하도록 기도해 주세요.</p>
         <a class="pill" href="#together/prayer">기도 제목 보기<span class="ar"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5"/></svg></span></a>
       </div>
     </div>
@@ -1262,7 +1262,7 @@ footer .wrap{padding-block:56px 48px}
       <div class="f-links"><a href="#about">교회소개</a><a href="#worship">예배안내</a><a href="#word">말씀</a><a href="#bulletin">주보</a><a href="#together">함께하기</a><a href="https://cafe.naver.com/midbarchurch" target="_blank" rel="noopener">네이버 카페 ↗</a><a href="https://www.youtube.com/@midbar-church-smilepastor" target="_blank" rel="noopener">유튜브 ↗</a></div>
     </div>
     <div class="f-bot">
-      <address id="footAddr"><span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>경기도 고양시 숲속마을1로 26 다인타운 4층 (일산은광교회 예배당)</span><span><a href="tel:01057254319" style="color:inherit;text-decoration:none">010-5725-4319</a></span></address>
+      <address id="footAddr"><span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>경기도 고양시 일산동구 애현1길 16 에코라운지 2층</span><span><a href="tel:01057254319" style="color:inherit;text-decoration:none">010-5725-4319</a></span></address>
       <span>© 2026 광야교회</span>
     </div>
   </div>
@@ -1439,7 +1439,12 @@ footer .wrap{padding-block:56px 48px}
       var z=el.closest("[data-zoom]");if(z)z.setAttribute("data-zoom",src);
     });
   }
+  /* 맨 아래 주소: 교회 요청(2026-12-23)으로 새 성전 주소를 '일산동구'까지 그대로 보여 줍니다.
+     관리자 페이지 '오시는 길' 주소가 아직 예전 예배당이면 새 주소를, 바뀐 뒤에는 관리자에서 적은 주소를 씁니다 */
+  var NEW_ADDR="경기도 고양시 일산동구 애현1길 16 에코라운지 2층";
+  function footAddress(a){return /숲속마을1로/.test(a)?NEW_ADDR:a}
   function render(C){
+    var rawAddr=(C&&C.place&&C.place.address)||"";
     C=noIlsan(C);
     if(!C)return;
     applyTexts(C);
@@ -1479,7 +1484,7 @@ footer .wrap{padding-block:56px 48px}
     if(gp){var want=G.photo&&/^[\w-]{10,}$/.test(G.photo)?"https://drive.google.com/thumbnail?id="+encodeURIComponent(G.photo)+"&sz=w800":(G.photoSrc||"pastor.jpg");if(gp.getAttribute("src")!==want)gp.setAttribute("src",want)}
     ALBUMS=(C.albums||[]).slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date))});renderAlbums();renderFaq(C);
     if(G.body)setHTML("greetBody",String(G.body).split(/\n\s*\n/).map(function(p){return '<p>'+BR(p.trim())+'</p>'}).join(""));
-    if(P.address)setHTML("footAddr",'<span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>'+E(P.address)+'</span><span><a href="tel:01057254319" style="color:inherit;text-decoration:none">010-5725-4319</a></span>');
+    if(P.address)setHTML("footAddr",'<span>대한예수교장로회 광야교회</span><span>담임목사 박규성</span><span>'+E(footAddress(rawAddr))+'</span><span><a href="tel:01057254319" style="color:inherit;text-decoration:none">010-5725-4319</a></span>');
   }
 
 
