@@ -912,7 +912,7 @@ footer .wrap{padding-block:56px 48px}
         <div class="side in d5" id="heroSide">
           주일 예배
           <b>오후 5:00</b>
-          금요기도회 오후 8:30 · 다인타운 4층
+          금요기도회 오후 8:30 · 에코라운지 2층
         </div>
       </div>
     </div>
@@ -1073,13 +1073,13 @@ footer .wrap{padding-block:56px 48px}
       <div><span class="k">장소</span><h2>오시는 길</h2></div>
       <div>
         <ul class="rows" id="placeRows">
-          <li><b>장소</b><span>일산은광교회 예배당 (임시 예배당)</span></li>
-          <li><b>주소</b><span>경기도 고양시 숲속마을1로 26 다인타운 4층<br><small style="color:var(--mute)">지번: 풍동 1293</small></span></li>
-          <li><b>대중교통</b><span><b style="font-family:var(--f-sans);font-size:15px;font-weight:700">버스</b> ‘숲속마을1단지’ 또는 ‘숲속마을1단지.풍동성당’ 정류장 하차<br>81 · 83 · 84 · 98 · 100번<br><b style="font-family:var(--f-sans);font-size:15px;font-weight:700">지하철</b> 경의중앙선 풍산역에서 81번 버스로 갈아타기</span></li>
-          <li><b>주차</b><span>주차 가능</span></li>
+          <li><b>장소</b><span>광야교회 예배당</span></li>
+          <li><b>주소</b><span>경기도 고양시 일산동구 애현1길 16 에코라운지 2층<br><small style="color:var(--mute)">지번: 풍동 1392-4</small></span></li>
+          <li><b>대중교통</b><span><b style="font-family:var(--f-sans);font-size:15px;font-weight:700">버스</b> ‘애니골입구’ 정류장 하차<br>999 · 81 · 87 · 96번<br><b style="font-family:var(--f-sans);font-size:15px;font-weight:700">지하철</b> 경의중앙선 풍산역 2번 출구로 나와서 동국대학교병원 방향으로 도보로 약 500m</span></li>
+          <li><b>주차</b><span>고양 YMCA나 이마트(풍산점) 주차장을 사용해 주시고, 건물주차장은 삼가해 주세요. 교회 앞 주택가에 주차시에는 반드시 흰색 실선 안에만 주차해 주세요.(노란선에 물려서 주차하시면 범칙금이 부과됩니다.)</span></li>
         </ul>
         <div class="map" id="mapBox"></div>
-        <div class="map-acts" id="mapActs"><a class="pill dark" id="mapKakao" href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EB%8F%99%EA%B5%AC%20%EC%88%B2%EC%86%8D%EB%A7%88%EC%9D%841%EB%A1%9C%2026" target="_blank" rel="noopener">카카오맵 길찾기<span class="ar">↗</span></a><a class="pill" id="mapNaver" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EB%8F%99%EA%B5%AC%20%EC%88%B2%EC%86%8D%EB%A7%88%EC%9D%841%EB%A1%9C%2026" target="_blank" rel="noopener">네이버 지도 길찾기<span class="ar">↗</span></a></div>
+        <div class="map-acts" id="mapActs"><a class="pill dark" id="mapKakao" href="https://map.kakao.com/link/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EB%8F%99%EA%B5%AC%20%EC%95%A0%ED%98%841%EA%B8%B8%2016" target="_blank" rel="noopener">카카오맵 길찾기<span class="ar">↗</span></a><a class="pill" id="mapNaver" href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EC%9D%BC%EC%82%B0%EB%8F%99%EA%B5%AC%20%EC%95%A0%ED%98%841%EA%B8%B8%2016" target="_blank" rel="noopener">네이버 지도 길찾기<span class="ar">↗</span></a></div>
       </div>
     </div>
   </div>
@@ -1376,7 +1376,7 @@ footer .wrap{padding-block:56px 48px}
   var CHURCH_LL=[37.6634723,126.7990264], CHURCH_NAME="광야교회", mapAddr="", mapDone=false;
   function googleMap(q){
     var box=document.getElementById("mapBox");if(!box)return;
-    var src="https://maps.google.com/maps?q="+encodeURIComponent(q||"경기도 고양시 숲속마을1로 26")+"&hl=ko&z=17&output=embed";
+    var src="https://maps.google.com/maps?q="+encodeURIComponent(q||"경기도 고양시 일산동구 애현1길 16")+"&hl=ko&z=17&output=embed";
     var f=document.getElementById("mapFrame");
     if(!f){box.innerHTML='<iframe id="mapFrame" title="광야교회 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>';f=document.getElementById("mapFrame")}
     if(f.getAttribute("src")!==src)f.setAttribute("src",src);
@@ -1389,11 +1389,13 @@ footer .wrap{padding-block:56px 48px}
       var map=new naver.maps.Map("naverMap",{center:pos,zoom:17,zoomControl:true,zoomControlOptions:{position:naver.maps.Position.TOP_RIGHT},mapDataControl:false,scaleControl:false});
       new naver.maps.Marker({position:pos,map:map,icon:{content:'<div class="nmk"><span>'+CHURCH_NAME+'</span></div>',anchor:new naver.maps.Point(0,0)}});
     }
-    var def=/숲속마을1로\s*26/.test(mapAddr)||!mapAddr;
-    if(def||!naver.maps.Service){place(CHURCH_LL);return}
+    /* 새 성전(애현1길 16)은 주소로 위치를 찾고, 못 찾으면 구글 지도로 그 주소를 보여 줍니다 */
+    var def=/숲속마을1로\s*26/.test(mapAddr);
+    if(def){place(CHURCH_LL);return}
+    if(!mapAddr||!naver.maps.Service){googleMap(mapAddr);return}
     naver.maps.Service.geocode({query:mapAddr},function(st,res){
       var a=st===naver.maps.Service.Status.OK&&res.v2&&res.v2.addresses&&res.v2.addresses[0];
-      place(a?[+a.y,+a.x]:CHURCH_LL);
+      if(a)place([+a.y,+a.x]);else googleMap(mapAddr);
     });
   }
   function initMap(){
@@ -1443,10 +1445,16 @@ footer .wrap{padding-block:56px 48px}
      관리자 페이지 '오시는 길' 주소가 아직 예전 예배당이면 새 주소를, 바뀐 뒤에는 관리자에서 적은 주소를 씁니다 */
   var NEW_ADDR="경기도 고양시 일산동구 애현1길 16 에코라운지 2층";
   function footAddress(a){return /숲속마을1로/.test(a)?NEW_ADDR:a}
+  /* 오시는 길: 교회 요청(2026-12-24, R261224-6579)으로 새 성전 안내로 바꿉니다.
+     관리자 페이지 '오시는 길'이 아직 예전 예배당(숲속마을1로)이면 아래 내용을, 관리자에서 주소를 바꾼 뒤에는 관리자에서 적은 내용을 씁니다 */
+  var NEW_PLACE={name:"광야교회 예배당",short:"에코라운지 2층",address:NEW_ADDR,jibun:"풍동 1392-4",
+    transit:"버스: ‘애니골입구’ 정류장 하차 (999 · 81 · 87 · 96번)\n지하철: 경의중앙선 풍산역 2번 출구로 나와서 동국대학교병원 방향으로 도보로 약 500m",
+    parking:"고양 YMCA나 이마트(풍산점) 주차장을 사용해 주시고, 건물주차장은 삼가해 주세요. 교회 앞 주택가에 주차시에는 반드시 흰색 실선 안에만 주차해 주세요.(노란선에 물려서 주차하시면 범칙금이 부과됩니다.)"};
   function render(C){
     var rawAddr=(C&&C.place&&C.place.address)||"";
     C=noIlsan(C);
     if(!C)return;
+    if(/숲속마을1로/.test(rawAddr))C.place=NEW_PLACE;
     applyTexts(C);
     var W=C.worship||[], P=C.place||{}, N=(C.news||[]).slice(), O=C.offering||{}, G=C.greeting||{};
     if(C.hero&&C.hero.sub)setHTML("heroSub",E(C.hero.sub));
