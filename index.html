@@ -1633,8 +1633,10 @@ footer .wrap{padding-block:56px 48px}
   var BUL=[], WK=["일","월","화","수","목","금","토"];
   function ymd(d){var z=function(n){return (n<10?"0":"")+n};return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate())}
   function kd(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||"");if(!m)return E(s);var d=new Date(+m[1],m[2]-1,+m[3]);return (+m[2])+"월 "+(+m[3])+"일 ("+WK[d.getDay()]+")"}
-  function fimg(f){return f.src||("https://drive.google.com/thumbnail?id="+encodeURIComponent(f.drive)+"&sz=w2000")}
-  function flink(f){return f.src||("https://drive.google.com/file/d/"+encodeURIComponent(f.drive)+"/view")}
+  /* 주소만 고친 주보: 관리자에 올라온 원본(드라이브 번호) 대신 고친 그림을 보여 줍니다. 새로 올리면 번호가 달라져 새 그림이 나옵니다 */
+  var BUL_FIX={"1YQplV5EsiXC6Hts9kNrgX61_bQXpaUK3":"bulletins/2026-12-25-1.jpg"};
+  function fimg(f){return f.src||BUL_FIX[f.drive]||("https://drive.google.com/thumbnail?id="+encodeURIComponent(f.drive)+"&sz=w2000")}
+  function flink(f){return f.src||BUL_FIX[f.drive]||("https://drive.google.com/file/d/"+encodeURIComponent(f.drive)+"/view")}
   /* 목록용 날짜: 2026년 11월 8일 */
   function kdy(s){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||"");return m?m[1]+"년 "+(+m[2])+"월 "+(+m[3])+"일":E(s)}
   function bcard(b,label){
