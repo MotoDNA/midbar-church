@@ -29,7 +29,7 @@ SERVICES = {
     "금요기도회": (4, "20:30", "22:00"),
 }
 
-IMAGES = [SITE + "og-image.jpg?v=6", SITE + "poster.jpg"]
+IMAGES = [SITE + "og-image.jpg?v=7", SITE + "poster.jpg"]
 
 
 def next_occurrence(now, weekday, start, end):
