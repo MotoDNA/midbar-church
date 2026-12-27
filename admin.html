@@ -807,7 +807,7 @@ textarea.inp{min-height:130px;resize:vertical;line-height:1.6}
     if(all||which==="newcomer")draft.newcomer=clone(savedNewc());
   }
   var DEFAULT_HISTORY=[{label:"2026. 09. 13",text:"일산은광교회 당회에서 예배당 무상 사용을 허락해 주심"},{label:"2026. 09. 18",text:"개척을 위한 준비기도회로 첫 현장 예배"},{label:"기도 중",text:"단독 예배 처소 마련"}];
-  var DEFAULT_NEWC=[{step:"처음 오신 날",title:"함께 예배드리기",text:"주일 오후 5시, 편하게 오셔서 함께 예배드리세요."},{step:"예배 후",title:"새가족 등록카드 작성",text:"광야교회 등록을 원하시면 예배 후 새가족 등록카드를 작성해 주세요."},{step:"그다음",title:"새가족 심방",text:"목사님이 가정을 찾아가 함께 기도하는 새가족 등록 심방이 있습니다."}];
+  var DEFAULT_NEWC=[{step:"처음 오신 날",title:"함께 예배드리기",text:"주일 오전 11시 30분, 편하게 오셔서 함께 예배드리세요."},{step:"예배 후",title:"새가족 등록카드 작성",text:"광야교회 등록을 원하시면 예배 후 새가족 등록카드를 작성해 주세요."},{step:"그다음",title:"새가족 심방",text:"목사님이 가정을 찾아가 함께 기도하는 새가족 등록 심방이 있습니다."}];
   function savedNewc(){return (saved&&saved.newcomer)||DEFAULT_NEWC}
   function savedHistory(){return (saved&&saved.history)||DEFAULT_HISTORY}
   function sortedNews(){return (saved.news||[]).slice().sort(function(a,b){return (b.pinned?1:0)-(a.pinned?1:0)||String(b.date).localeCompare(String(a.date))})}
@@ -1377,7 +1377,7 @@ textarea.inp{min-height:130px;resize:vertical;line-height:1.6}
     $("#worshipEdit").innerHTML=W.length?W.map(function(w,i){return '<div class="ge-row w" data-sec="worship" data-i="'+i+'">'+
       '<input class="inp" data-f="name" value="'+E(w.name)+'" placeholder="예배 이름" aria-label="예배 이름">'+
       '<input class="inp" data-f="desc" value="'+E(w.desc)+'" placeholder="설명 (예: 인도 박규성 담임목사)" aria-label="설명">'+
-      '<input class="inp" data-f="time" value="'+E(w.time)+'" placeholder="오후 5:00" aria-label="시간">'+rowTools(i,W.length)+'</div>'}).join(""):'<div class="empty">예배가 없습니다. 아래 <b>예배 추가</b>를 눌러 주세요.</div>';
+      '<input class="inp" data-f="time" value="'+E(w.time)+'" placeholder="오전 11:30" aria-label="시간">'+rowTools(i,W.length)+'</div>'}).join(""):'<div class="empty">예배가 없습니다. 아래 <b>예배 추가</b>를 눌러 주세요.</div>';
   }
   function renderHist(){
     var H=draft.history||[];
