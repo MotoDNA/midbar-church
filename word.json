@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-21T17:53:34+09:00",
+ "updated": "2026-12-28T15:31:41+09:00",
  "categories": [
   {
    "key": "sunday",
    "name": "주일설교",
    "videos": [
+    {
+     "id": "XlYicf8eGMk",
+     "title": "행복하다고 느낄 때",
+     "scripture": "신명기 33:29",
+     "date": "2026-12-27",
+     "note": ""
+    },
     {
      "id": "N_jxwi9SXf4",
      "title": "순종해야 할 때",
